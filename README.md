@@ -1,6 +1,6 @@
 # Depression detection with the FCL architecture
 
-This project explores binary text classification of social-media posts into `DEPR` (depressive) and `N-DEPR` (non-depressive). It is an experimental NLP project, not a medical diagnostic tool.
+This project explores binary text classification of social-media posts into `DEPR` (depressive) and `N-DEPR` (non-depressive). It is an experimental NLP project, not a medical diagnostic tool. Academic Projet.
 
 ## Algorithm
 
