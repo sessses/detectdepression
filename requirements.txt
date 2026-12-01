@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+nltk
+fasttext-wheel
+tensorflow
+torch
+scikit-learn
+jupyterlab
